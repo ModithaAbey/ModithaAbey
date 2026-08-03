@@ -5,6 +5,7 @@
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=SupunBHerath&label=Profile%20views&color=0e75b6&style=flat" alt="ModithaAbey" /> </p>
 <h3 align="center">"Discovering Tech: A Passionate IT Student's Journey"</h3>
 
+
  ## <picture> About me </picture>
 <br>
 <img align="right" height="270px" alt="GIF" src="https://media.giphy.com/media/CVtNe84hhYF9u/giphy.gif"  />
