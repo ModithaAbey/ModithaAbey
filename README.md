@@ -2,7 +2,7 @@
 
 # Moditha Abeysinghe
 
-**Undergraduate · Front-End Web Development**
+**Undergraduate**
 
 <p>
   <img src="https://img.shields.io/badge/Status-Learning-8A2BE2?style=flat-square" />
