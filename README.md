@@ -1,68 +1,77 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Moditha%20Abeysinghe&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Undergraduate%20%7C%20Front-End%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
+# Moditha Abeysinghe
+
+**Undergraduate · Front-End Web Development**
+
+<p>
+  <img src="https://img.shields.io/badge/Status-Learning-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Front--End%20Development-2b2d42?style=flat-square" />
+</p>
+
+<a href="https://www.linkedin.com/in/moditha-abeysinghe-1a19623b0/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=8A2BE2&background=00000000&center=true&vCenter=true&width=550&lines=Undergraduate+%7C+IT+Student;Building+with+HTML%2C+CSS+%26+JavaScript;Learning+something+new+every+day" alt="Typing SVG" />
-  </a>
+<br>
+
+## About
+
+I'm an undergraduate with a strong interest in front-end web development. I enjoy building clean, functional interfaces and I'm continuously sharpening my skills in HTML, CSS, and JavaScript. I'm always open to collaborating on web development projects and learning new technologies along the way.
+
+<br>
+
+## Skills
+
+| Category | Technologies |
+|---|---|
+| Markup & Styling | HTML5, CSS3 |
+| Scripting | JavaScript |
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ModithaAbey&label=Profile+Views&color=8A2BE2&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/ModithaAbey?label=Followers&style=for-the-badge&color=8A2BE2" alt="followers" />
-</p>
+<br>
 
----
+## GitHub Overview
 
-### `whoami`
+<div align="center">
 
-```yaml
-name: Moditha Abeysinghe
-role: Undergraduate
-focus: Front-End Web Development
-currently_learning: HTML, CSS, JavaScript
-looking_to_collaborate: Web Development Projects
-fun_fact: "Always exploring new tech, one project at a time"
-```
+<img src="https://github-readme-stats.vercel.app/api?username=ModithaAbey&show_icons=true&theme=default&hide_border=true&count_private=true" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ModithaAbey&layout=compact&theme=default&hide_border=true" width="35%" />
 
----
+<br>
 
-### 🛠️ Tech Stack
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ModithaAbey&theme=default&hide_border=true" width="60%" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
+</div>
 
----
+<br>
 
-### 📊 GitHub Stats
+## Currently
+
+- 🎓 Studying as an undergraduate
+- 💻 Practicing and building projects with HTML, CSS, and JavaScript
+- 🤝 Open to collaborating on web development projects
+- 📈 Focused on continuous, steady improvement
+
+<br>
+
+## Contact
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ModithaAbey&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ModithaAbey&theme=radical&hide_border=true&background=0d1117" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ModithaAbey&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" width="50%" />
-</p>
-
----
-
-### 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/moditha-abeysinghe-1a19623b0/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/moditha-abeysinghe-1a19623b0/">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
+<sub>Thanks for visiting my profile.</sub>
 
 </div>
